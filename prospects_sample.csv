@@ -1,0 +1,5 @@
+company,industry,company_size,country,tech_stack,pain_points,contact_name,contact_email,website
+PipeRocket SaaS,SaaS,45,Ireland,HubSpot + Zapier,manual lead triage and slow follow-up,Aoife,aoife@piperocket.io,https://piperocket.io
+Emerald Creative,Agencies,12,Ireland,Notion + Airtable,no lead scoring and low conversion,Ronan,ronan@emeraldcreative.ie,https://emeraldcreative.ie
+Atlas Manufacturing,Manufacturing,600,UK,Salesforce,crm cleanup,Tom,tom@atlasmfg.com,https://atlasmfg.com
+LegalWave,Professional Services,30,Ireland,Pipedrive + Calendly,inbound bottleneck and overloaded sales team,Claire,claire@legalwave.ie,https://legalwave.ie

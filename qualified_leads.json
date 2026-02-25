@@ -1,0 +1,75 @@
+{
+  "business": "Nexus Flow",
+  "website": "https://www.nexusflow.irish",
+  "offer": "AI workflow automation that captures inbound leads, qualifies them automatically, and routes high-intent opportunities to sales faster.",
+  "min_score": 60,
+  "total_prospects": 4,
+  "qualified_leads": [
+    {
+      "score": 85,
+      "fit_notes": [
+        "Industry is inside target ICP",
+        "Company size matches best-fit segment",
+        "High-intent signals found: manual lead triage, slow follow-up",
+        "Direct contact email available"
+      ],
+      "prospect": {
+        "company": "PipeRocket SaaS",
+        "industry": "SaaS",
+        "company_size": 45,
+        "country": "Ireland",
+        "tech_stack": "HubSpot + Zapier",
+        "pain_points": "manual lead triage and slow follow-up",
+        "contact_name": "Aoife",
+        "contact_email": "aoife@piperocket.io",
+        "website": "https://piperocket.io"
+      },
+      "outreach_subject": "PipeRocket SaaS: quick idea to speed up lead response",
+      "outreach_body": "Hi Aoife,\n\nI noticed PipeRocket SaaS may be dealing with manual lead triage and slow follow-up. At Nexus Flow, we help teams automate lead capture + qualification so sales can focus on hot opportunities.\n\nBased on your stack (HubSpot + Zapier), we could set up a lightweight flow that integrates into your current tools without replacing your CRM.\n\nOpen to a 15-minute walkthrough this week?\n\nBest,\nNexus Flow\nhttps://www.nexusflow.irish"
+    },
+    {
+      "score": 85,
+      "fit_notes": [
+        "Industry is inside target ICP",
+        "Company size matches best-fit segment",
+        "High-intent signals found: low conversion, no lead scoring",
+        "Direct contact email available"
+      ],
+      "prospect": {
+        "company": "Emerald Creative",
+        "industry": "Agencies",
+        "company_size": 12,
+        "country": "Ireland",
+        "tech_stack": "Notion + Airtable",
+        "pain_points": "no lead scoring and low conversion",
+        "contact_name": "Ronan",
+        "contact_email": "ronan@emeraldcreative.ie",
+        "website": "https://emeraldcreative.ie"
+      },
+      "outreach_subject": "Emerald Creative: quick idea to speed up lead response",
+      "outreach_body": "Hi Ronan,\n\nI noticed Emerald Creative may be dealing with no lead scoring and low conversion. At Nexus Flow, we help teams automate lead capture + qualification so sales can focus on hot opportunities.\n\nBased on your stack (Notion + Airtable), we could set up a lightweight flow that integrates into your current tools without replacing your CRM.\n\nOpen to a 15-minute walkthrough this week?\n\nBest,\nNexus Flow\nhttps://www.nexusflow.irish"
+    },
+    {
+      "score": 85,
+      "fit_notes": [
+        "Industry is inside target ICP",
+        "Company size matches best-fit segment",
+        "High-intent signals found: inbound bottleneck, overloaded sales team",
+        "Direct contact email available"
+      ],
+      "prospect": {
+        "company": "LegalWave",
+        "industry": "Professional Services",
+        "company_size": 30,
+        "country": "Ireland",
+        "tech_stack": "Pipedrive + Calendly",
+        "pain_points": "inbound bottleneck and overloaded sales team",
+        "contact_name": "Claire",
+        "contact_email": "claire@legalwave.ie",
+        "website": "https://legalwave.ie"
+      },
+      "outreach_subject": "LegalWave: quick idea to speed up lead response",
+      "outreach_body": "Hi Claire,\n\nI noticed LegalWave may be dealing with inbound bottleneck and overloaded sales team. At Nexus Flow, we help teams automate lead capture + qualification so sales can focus on hot opportunities.\n\nBased on your stack (Pipedrive + Calendly), we could set up a lightweight flow that integrates into your current tools without replacing your CRM.\n\nOpen to a 15-minute walkthrough this week?\n\nBest,\nNexus Flow\nhttps://www.nexusflow.irish"
+    }
+  ]
+}
